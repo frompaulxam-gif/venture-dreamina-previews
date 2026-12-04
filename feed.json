@@ -1,0 +1,480 @@
+{
+ "title": "Venture Archives",
+ "subtitle": "Dreamina previews",
+ "ratio": "0.5625",
+ "groups": {
+  "couple": "Couple at the car",
+  "her": "Her solo",
+  "shirt": "Shirt details",
+  "him": "Him at the car",
+  "hatch": "Hatch action"
+ },
+ "order": [
+  "couple",
+  "her",
+  "shirt",
+  "him",
+  "hatch"
+ ],
+ "items": [
+  {
+   "title": "Couple beside the open door",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 01 \u00b7 Original",
+    "Shot 1/3"
+   ],
+   "short": "M",
+   "id": "01-mountains-original-shot-1",
+   "group": "couple",
+   "kind": "video",
+   "dur": 3.08,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Couple beside the open door",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 01 \u00b7 Repair",
+    "Shot 1/3"
+   ],
+   "short": "M",
+   "id": "01-mountains-repair-shot-1",
+   "group": "couple",
+   "kind": "video",
+   "dur": 3.22,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Couple beside the open door",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Edit 01",
+    "Shot 1/3"
+   ],
+   "short": "C",
+   "id": "01-chalet-original-shot-1",
+   "group": "couple",
+   "kind": "video",
+   "dur": 3.25,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Couple, closer view",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 02",
+    "Shot 1/3"
+   ],
+   "short": "M",
+   "id": "02-mountains-original-shot-1",
+   "group": "couple",
+   "kind": "video",
+   "dur": 2.72,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Couple, closer view",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Edit 02",
+    "Shot 1/3"
+   ],
+   "short": "C",
+   "id": "02-chalet-original-shot-1",
+   "group": "couple",
+   "kind": "video",
+   "dur": 3.38,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Couple, side angle by the door",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 03",
+    "Shot 1/3"
+   ],
+   "short": "M",
+   "id": "03-mountains-original-shot-1",
+   "group": "couple",
+   "kind": "video",
+   "dur": 2.55,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Couple, side angle by the door",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Edit 03",
+    "Shot 1/3"
+   ],
+   "short": "C",
+   "id": "03-chalet-original-shot-1",
+   "group": "couple",
+   "kind": "video",
+   "dur": 3.38,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "From collar to cuff",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 02",
+    "Shot 2/3"
+   ],
+   "short": "M",
+   "id": "02-mountains-original-shot-2",
+   "group": "her",
+   "kind": "video",
+   "dur": 2.92,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "From collar to cuff",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Edit 02",
+    "Shot 2/3"
+   ],
+   "short": "C",
+   "id": "02-chalet-original-shot-2",
+   "group": "her",
+   "kind": "video",
+   "dur": 3.28,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Her open shirt and sleeve",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 04",
+    "Shot 2/3"
+   ],
+   "short": "M",
+   "id": "04-mountains-original-shot-2",
+   "group": "her",
+   "kind": "video",
+   "dur": 3.17,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Her open shirt and sleeve",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Edit 04",
+    "Shot 2/3"
+   ],
+   "short": "C",
+   "id": "04-chalet-original-shot-2",
+   "group": "her",
+   "kind": "video",
+   "dur": 3.08,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Placket, embroidery and hands",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 01 \u00b7 Original",
+    "Shot 2/3"
+   ],
+   "short": "M",
+   "id": "01-mountains-original-shot-2",
+   "group": "shirt",
+   "kind": "video",
+   "dur": 2.63,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Placket, embroidery and hands",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 01 \u00b7 Repair",
+    "Shot 2/3"
+   ],
+   "short": "M",
+   "id": "01-mountains-repair-shot-2",
+   "group": "shirt",
+   "kind": "video",
+   "dur": 3.2,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Placket, embroidery and hands",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Edit 01",
+    "Shot 2/3"
+   ],
+   "short": "C",
+   "id": "01-chalet-original-shot-2",
+   "group": "shirt",
+   "kind": "video",
+   "dur": 3.25,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Collar adjustment",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 04",
+    "Shot 1/3"
+   ],
+   "short": "M",
+   "id": "04-mountains-original-shot-1",
+   "group": "shirt",
+   "kind": "video",
+   "dur": 3.47,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Collar adjustment",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Edit 04",
+    "Shot 1/3"
+   ],
+   "short": "C",
+   "id": "04-chalet-original-shot-1",
+   "group": "shirt",
+   "kind": "video",
+   "dur": 3.47,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Sleeves and sunglasses",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 03",
+    "Shot 2/3"
+   ],
+   "short": "M",
+   "id": "03-mountains-original-shot-2",
+   "group": "him",
+   "kind": "video",
+   "dur": 3.53,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "His straight-on fit",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 03",
+    "Shot 3/3"
+   ],
+   "short": "M",
+   "id": "03-mountains-original-shot-3",
+   "group": "him",
+   "kind": "video",
+   "dur": 3.93,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Sleeves and sunglasses",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Edit 03",
+    "Shot 2/3"
+   ],
+   "short": "C",
+   "id": "03-chalet-original-shot-2",
+   "group": "him",
+   "kind": "video",
+   "dur": 2.95,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "His straight-on fit",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Edit 03",
+    "Shot 3/3"
+   ],
+   "short": "C",
+   "id": "03-chalet-original-shot-3",
+   "group": "him",
+   "kind": "video",
+   "dur": 3.68,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "His side profile at the door",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 04",
+    "Shot 3/3"
+   ],
+   "short": "M",
+   "id": "04-mountains-original-shot-3",
+   "group": "him",
+   "kind": "video",
+   "dur": 3.38,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "His side profile at the door",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Edit 04",
+    "Shot 3/3"
+   ],
+   "short": "C",
+   "id": "04-chalet-original-shot-3",
+   "group": "him",
+   "kind": "video",
+   "dur": 3.47,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Hatch opening from the side",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 01 \u00b7 Original",
+    "Shot 3/3"
+   ],
+   "short": "M",
+   "id": "01-mountains-original-shot-3",
+   "group": "hatch",
+   "kind": "video",
+   "dur": 4.3,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Hatch opening from the side",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 01 \u00b7 Repair",
+    "Shot 3/3"
+   ],
+   "short": "M",
+   "id": "01-mountains-repair-shot-3",
+   "group": "hatch",
+   "kind": "video",
+   "dur": 3.6,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Hatch opening from the side",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Edit 01",
+    "Shot 3/3"
+   ],
+   "short": "C",
+   "id": "01-chalet-original-shot-3",
+   "group": "hatch",
+   "kind": "video",
+   "dur": 3.52,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Hatch closing and rear profile",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Edit 02",
+    "Shot 3/3"
+   ],
+   "short": "M",
+   "id": "02-mountains-original-shot-3",
+   "group": "hatch",
+   "kind": "video",
+   "dur": 4.38,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Hatch closing and rear profile",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Edit 02",
+    "Shot 3/3"
+   ],
+   "short": "C",
+   "id": "02-chalet-original-shot-3",
+   "group": "hatch",
+   "kind": "video",
+   "dur": 3.35,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  }
+ ]
+}
